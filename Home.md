@@ -1,10 +1,10 @@
 Relevant Links:
 
-##Administrative
+## Administrative
 
 Mozilla Contact Points: https://developer.mozilla.org/en-US/Add-ons#contactus
 
-##Webextensions versus Mozilla Legacy Technologies
+## Webextensions versus Mozilla Legacy Technologies
 
 Addon-sdk versus web extensions: https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Comparison_with_the_Add-on_SDK
 
